@@ -1,0 +1,9 @@
+Name,DOB,Birth_Time,Birth_Place,storage_url
+John & Jane,1990-01-01,12:00,New York,s3://siddh-astrology-data/couples/121d62de_20250807T181818Z.json
+Ram & Sita,1989-07-15,06:30,Varanasi,s3://siddh-astrology-data/couples/1ba94634_20250807T181822Z.json
+Alex & Maria,1992-03-22,18:45,London,s3://siddh-astrology-data/couples/2270388b_20250807T181825Z.json
+Wei & Lin,1988-11-05,09:15,Beijing,s3://siddh-astrology-data/couples/2449aa01_20250807T181827Z.json
+Carlos & Sofia,1991-08-30,23:10,Mexico City,s3://siddh-astrology-data/couples/7d2bb8ee_20250807T181830Z.json
+Ava & Noah,1993-12-12,15:00,Sydney,s3://siddh-astrology-data/couples/c923c9ed_20250807T181834Z.json
+Fatima & Omar,1987-05-19,04:50,Cairo,s3://siddh-astrology-data/couples/30ca05ae_20250807T181837Z.json
+siddh and sonambajwa,,,,s3://siddh-astrology-data/couples/d7c375b2_20250807T181841Z.json
